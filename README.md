@@ -35,3 +35,34 @@ focus:
   - Mobile Development (React Native)
 currently_learning: Building scalable systems & real-world engineering projects
 fun_fact: I enjoy turning complex ideas into clean, interactive interfaces
+
+---
+
+### 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ivihernan&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="GitHub Trophies" />
+</div>
+
+---
+
+### 💡 Dev Quote
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+</div>
+
+---
+
+### 📫 Quick Links & More
+
+<details>
+  <summary><b>Click to expand my setup & current focus</b></summary>
+  <br>
+
+- 💻 **Editor:** Visual Studio Code
+- 🦀 **Desktop Stack:** Tauri v2 + Rust + React + TypeScript
+- 🌐 **Web Stack:** HTML, CSS, JavaScript, TypeScript, PHP, MySQL
+- ⚡ **Currently building:** Interactive desktop visualizers & full-stack web apps
+
+</details>
