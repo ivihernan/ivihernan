@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Banner animado -->
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2f80ed,100:56ccf2&height=180&section=header&text=Iván%20Hernández&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20%7C%20Mobile%20%7C%20Desktop%20(Tauri%20%2B%20Rust)&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2f80ed,100:56ccf2&height=180&section=header&text=Iván%20Hernández&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20%7C%20Mobile%20%7C%20Desktop%20(Tauri%20%2B%20Rust)&descAlignY=58&descSize=16)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2f80ed,100:56ccf2&height=180&section=header&text=Iván%20Hernández&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20%7C%20Mobile%20%7C%20Desktop%20(Tauri%20%2B%20Rust)&descAlignY=58&descSize=16" width="100%" />
 
 <!-- Texto animado tipo terminal -->
-<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-  <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=56CCF2&center=true&vCenter=true&width=550&lines=Building+web+%26+mobile+apps+%F0%9F%9A%80;Desktop+development+with+Tauri+%2B+Rust+%F0%9F%A6%80;Always+learning+something+new+%E2%9A%A1](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=56CCF2&center=true&vCenter=true&width=550&lines=Building+web+%26+mobile+apps+%F0%9F%9A%80;Desktop+development+with+Tauri+%2B+Rust+%F0%9F%A6%80;Always+learning+something+new+%E2%9A%A1)" alt="Typing SVG" />
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=56CCF2&center=true&vCenter=true&width=550&lines=Building+web+%26+mobile+apps+%F0%9F%9A%80;Desktop+development+with+Tauri+%2B+Rust+%F0%9F%A6%80;Always+learning+something+new+%E2%9A%A1" alt="Typing SVG" />
 </a>
 
 <br>
@@ -25,6 +25,10 @@
 ---
 
 ### 👨‍💻 About Me
+
+- 🌱 Currently expanding my skills in **Full-Stack Web Development** and **Mobile Apps (React Native)**.
+- 🖥️ Building cross-platform desktop applications with **Tauri, React, TypeScript & Rust**.
+- 🚀 Always learning new tools and building real-world projects.
 
 ```yaml
 name: Iván Hernández
