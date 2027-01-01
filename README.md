@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Banner animado -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2f80ed,100:56ccf2&height=180&section=header&text=Iván%20Hernández&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20%7C%20Mobile%20%7C%20Desktop%20(Tauri%20%2B%20Rust)&descAlignY=58&descSize=16" width="100%" />
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2f80ed,100:56ccf2&height=180&section=header&text=Iván%20Hernández&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20%7C%20Mobile%20%7C%20Desktop%20(Tauri%20%2B%20Rust)&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2f80ed,100:56ccf2&height=180&section=header&text=Iván%20Hernández&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20%7C%20Mobile%20%7C%20Desktop%20(Tauri%20%2B%20Rust)&descAlignY=58&descSize=16)" width="100%" />
 
 <!-- Texto animado tipo terminal -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=56CCF2&center=true&vCenter=true&width=550&lines=Building+web+%26+mobile+apps+%F0%9F%9A%80;Desktop+development+with+Tauri+%2B+Rust+%F0%9F%A6%80;Always+learning+something+new+%E2%9A%A1" alt="Typing SVG" />
+<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
+  <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=56CCF2&center=true&vCenter=true&width=550&lines=Building+web+%26+mobile+apps+%F0%9F%9A%80;Desktop+development+with+Tauri+%2B+Rust+%F0%9F%A6%80;Always+learning+something+new+%E2%9A%A1](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=56CCF2&center=true&vCenter=true&width=550&lines=Building+web+%26+mobile+apps+%F0%9F%9A%80;Desktop+development+with+Tauri+%2B+Rust+%F0%9F%A6%80;Always+learning+something+new+%E2%9A%A1)" alt="Typing SVG" />
 </a>
 
 <br>
@@ -35,34 +35,3 @@ focus:
   - Mobile Development (React Native)
 currently_learning: Building scalable systems & real-world engineering projects
 fun_fact: I enjoy turning complex ideas into clean, interactive interfaces
-
----
-
-### 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ivihernan&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="GitHub Trophies" />
-</div>
-
----
-
-### 💡 Dev Quote
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</div>
-
----
-
-### 📫 Quick Links & More
-
-<details>
-  <summary><b>Click to expand my setup & current focus</b></summary>
-  <br>
-
-- 💻 **Editor:** Visual Studio Code
-- 🦀 **Desktop Stack:** Tauri v2 + Rust + React + TypeScript
-- 🌐 **Web Stack:** HTML, CSS, JavaScript, TypeScript, PHP, MySQL
-- ⚡ **Currently building:** Interactive desktop visualizers & full-stack web apps
-
-</details>
